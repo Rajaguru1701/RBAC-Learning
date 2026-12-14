@@ -1,0 +1,17 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/*.suo
+.vs/
+backend/Hris.Api/appsettings.Development.json
+
+# Angular / Node
+frontend/**/node_modules/
+frontend/**/dist/
+frontend/**/.angular/
+frontend/**/.vite/
+
+# OS / Misc
+.DS_Store
+Thumbs.db

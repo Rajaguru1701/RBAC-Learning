@@ -1,0 +1,6 @@
+@Hris.Api_HostAddress = http://localhost:5022
+
+GET {{Hris.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
